@@ -1,0 +1,13 @@
+# Evita que se ejecute PHP dentro de la carpeta de archivos subidos (seguridad)
+<IfModule mod_php7.c>
+  php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+  php_flag engine off
+</IfModule>
+<FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|cgi|asp|sh)$">
+  Require all denied
+</FilesMatch>
+
+# Evita que se pueda listar el contenido de las carpetas directamente
+Options -Indexes

@@ -1,0 +1,31 @@
+# Generado por el instalador — contiene credenciales de base de datos y la
+# clave secreta de la instalación. Nunca debe subirse al repositorio.
+/config.php
+/install.lock
+/setup-taller-prueba.lock
+
+# Archivos subidos en tiempo de ejecución (fotos de órdenes, logos de
+# talleres, fondos personalizados). Se conservan las carpetas (.gitkeep e
+# index.html de "listado deshabilitado"), pero no su contenido real.
+/uploads/ordenes/*
+!/uploads/ordenes/.gitkeep
+!/uploads/ordenes/index.html
+/uploads/talleres/*
+!/uploads/talleres/.gitkeep
+!/uploads/talleres/index.html
+/uploads/fondos/*
+!/uploads/fondos/.gitkeep
+!/uploads/fondos/index.html
+/uploads/inventario/*
+!/uploads/inventario/index.html
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs y temporales
+*.log
+*.tmp
