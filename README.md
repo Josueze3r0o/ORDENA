@@ -6,26 +6,23 @@ No es un servicio centralizado: cada Dealer lo instala en su propio hosting con 
 
 ## Capturas de pantalla
 
-**Panel del taller — Inicio**
-![Inicio](docs/screenshots/inicio.png)
-
-**Órdenes de trabajo**
-![Órdenes de trabajo](docs/screenshots/ordenes.png)
-
-**Galería de daños**
-![Galería de daños](docs/screenshots/galeria-danos.jpg)
-
-**Clientes**
-![Clientes](docs/screenshots/clientes.jpg)
-
-**Balance y ganancias**
-![Balance y ganancias](docs/screenshots/balance.jpg)
-
-**Configuración**
-![Configuración](docs/screenshots/configuracion.jpg)
-
-**Soporte**
-![Soporte](docs/screenshots/soporte.jpg)
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/inicio.png" width="270"><br><sub>Inicio</sub></td>
+<td align="center"><img src="docs/screenshots/ordenes.png" width="270"><br><sub>Órdenes de trabajo</sub></td>
+<td align="center"><img src="docs/screenshots/galeria-danos.jpg" width="270"><br><sub>Galería de daños</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/clientes.jpg" width="270"><br><sub>Clientes</sub></td>
+<td align="center"><img src="docs/screenshots/balance.jpg" width="270"><br><sub>Balance y ganancias</sub></td>
+<td align="center"><img src="docs/screenshots/configuracion.jpg" width="270"><br><sub>Configuración</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/soporte.jpg" width="270"><br><sub>Soporte</sub></td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
 ## Licencia
 
