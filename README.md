@@ -4,6 +4,29 @@ ORDENA es un SaaS auto-hospedado (estilo WordPress: lo subes a tu propio hosting
 
 No es un servicio centralizado: cada Dealer lo instala en su propio hosting con su propia base de datos, y desde ahí crea y administra los talleres que usan el sistema bajo su marca.
 
+## Capturas de pantalla
+
+**Panel del taller — Inicio**
+![Inicio](docs/screenshots/inicio.png)
+
+**Órdenes de trabajo**
+![Órdenes de trabajo](docs/screenshots/ordenes.png)
+
+**Galería de daños**
+![Galería de daños](docs/screenshots/galeria-danos.jpg)
+
+**Clientes**
+![Clientes](docs/screenshots/clientes.jpg)
+
+**Balance y ganancias**
+![Balance y ganancias](docs/screenshots/balance.jpg)
+
+**Configuración**
+![Configuración](docs/screenshots/configuracion.jpg)
+
+**Soporte**
+![Soporte](docs/screenshots/soporte.jpg)
+
 ## Licencia
 
 Este repositorio es público con fines de referencia y portafolio. El código **no tiene una licencia de código abierto** — no está autorizado su uso, copia, modificación o redistribución sin permiso explícito del autor. Todos los derechos reservados.
